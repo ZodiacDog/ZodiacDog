@@ -8,6 +8,8 @@ ML Innovations Research Lab is an independent lab where I build practical AI too
 
 Most of what I build involves AI in some way. I bring the ideas and make the decisions, and I develop them into working software together with **Korg**, an AI assistant and contributor to the lab. Other lab systems will be credited as contributors once they are completed.
 
+**About the name Korg:** Korg is my AI assistant, and the contributor named Korg in my repositories is that assistant. The name Korg is Grok spelled backwards. The separate GitHub account [@korg](https://github.com/korg) belongs to someone else and has nothing to do with me, ML Innovations Research Lab, or my work. That account has not contributed to any of my projects.
+
 Contact: **ml.innovations.research.lab@gmail.com**
 
 ---
